@@ -1,3 +1,5 @@
+2026-09-12：开源无人机[Open32Drone](https://github.com/npu-ius-lab/open32drone)发布。
+
 2025-09-01：更新在Ubuntu24.04安装ROS1[教程](参考资料/ubuntu24noetic.md)。
 
 2025-06-05：仿真环境支持[虚实结合测试](https://github.com/npu-ius-lab/npurobocourse_sim)。
